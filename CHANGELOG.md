@@ -2,6 +2,10 @@
 
 iPhone bridge for [Glucose Trace](https://github.com/UnadulteredIdol/GlucoseTrace). Version numbers match the watch app they go with.
 
+## 2.1 (2026-12-12)
+
+- No changes to the bridge. The version follows Glucose Trace 2.1 on the watch, which adds the "o" display. Protocol v6 is unchanged, so 2.0 and 2.1 on the phone and the watch all work together.
+
 ## 2.0 (2026-11-27)
 
 - **Protocol v6: packets are sealed with AES-CCM instead of XTEA** (AES-128 from Apple's CommonCrypto, CCM as in RFC 3610, 4-byte tag). Same packet size, messages and key. Needs Glucose Trace 2.0 on the watch; a 2.0 bridge and a 1.0 watch app do not connect (new characteristic UUID). Your key stays the same.
